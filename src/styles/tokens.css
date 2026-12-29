@@ -1,0 +1,16 @@
+/* Exact SKG Round 2 theme tokens. */
+:root {
+  --bg-app: #050706;
+  --bg-glow: #101a10;
+  --bg-card-start: #0e1410;
+  --bg-card-end: #151f16;
+  --border-card: rgba(255, 255, 255, 0.09);
+  --accent-lime: #b7ff00;
+  --accent-ink: #101800;
+  --text-primary: #f4f7f2;
+  --text-secondary: #a4aea5;
+  --muscle-rest: #1a241c;
+  --font-sans: 'Gilroy', 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+  --radius-card: 18px;
+  --radius-btn: 14px;
+}
